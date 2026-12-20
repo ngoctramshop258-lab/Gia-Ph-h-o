@@ -1,0 +1,6 @@
+{
+  "name": "Gia Phả họ Đào",
+  "description": "Ứng dụng quản lý cây phả hệ, hồ sơ thành viên, lịch giỗ Âm–Dương và phả ký dòng tộc họ Đào, hỗ trợ cài đặt trên Windows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
